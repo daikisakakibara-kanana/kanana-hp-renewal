@@ -36,7 +36,7 @@ assets/style.css      デザイン
 ## 3. 計測を入れる(約40分)
 
 1. **GA4**:プロパティを作成し、測定ID(G-xxxx)を控える
-2. **Googleタグマネージャー**:コンテナを作成し、コンテナID(GTM-xxxx)を `index.html` と `thanks/index.html` の `GTM-XXXXXXX` に置き換える(2か所)。IDが `XXXX` のままの間はタグは読み込まれない作りにしてある
+2. **Googleタグマネージャー**:コンテナ `GTM-PB2FNZCT` を `index.html` と `thanks/index.html` に設定済み(2か所)。GA4の測定IDは `G-FHDFTCF2FZ`、Google広告のお客様IDは `986-430-4435`
 3. GTMで次のタグを作る
    - GA4 設定タグ(全ページ)
    - GA4 イベント:トリガーはカスタムイベント `line_click` / `tel_click` / `demo_click`
