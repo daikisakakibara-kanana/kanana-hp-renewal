@@ -35,6 +35,10 @@ https://kanana-tech.jp （公開先: Cloudflare Pages。ドメインの契約は
 
 以後は `main` に push すると自動で公開される。
 
+### 開業スタートパック LP(`public/kaigyo/`)
+- 広告用LP。`https://kanana-tech.jp/kaigyo/` で公開。制作イメージ3つ(`demo/`)、送信完了(`thanks/`)、プライバシーポリシー(`privacy/`)
+- 電話番号・LINE・フォーム送信先は `public/kaigyo/assets/config.js`。公開と計測の手順は `docs/kaigyo-lp.md`
+
 ## 画像
 - `assets/img/hero-sea-*.jpg`: トップの写真
 - `assets/img/representative.jpg`: 代表写真
