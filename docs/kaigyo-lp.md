@@ -8,7 +8,7 @@
 index.html            LP本体
 thanks/index.html     送信完了ページ(コンバージョン計測用・noindex)
 privacy/index.html    プライバシーポリシー
-demo/aircon/          制作イメージ:エアコンクリーニング(noindex)
+demo/aircon/          制作イメージ:エアコン設置(noindex)
 demo/house/           制作イメージ:ハウスクリーニング(noindex)
 demo/denki/           制作イメージ:電気工事(noindex)
 assets/config.js      電話番号・LINE URL・フォーム送信先(ここだけ書き換える)
