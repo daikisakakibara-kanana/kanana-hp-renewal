@@ -1,21 +1,8 @@
 // ホームページ制作LP（/web/）
 // フォームの送信先は本体サイトと同じ Formspree。件名と type で LP 経由とわかるようにしている。
-document.documentElement.classList.add('js');
-
-// スクロールで少しずつ表示（動きを減らす設定のときは何もしない）
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const targets = document.querySelectorAll('.sec__title, .then__col, .bars__group, .cmp, .reason, .work, .price, .flow li, .faq');
-if (!reduce && 'IntersectionObserver' in window) {
-  targets.forEach(el => el.classList.add('reveal'));
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
-  }, { rootMargin: '0px 0px -10% 0px' });
-  targets.forEach(el => io.observe(el));
-}
-
 // 画面下の「無料で相談する」：ヒーローとフォームが見えているあいだは隠す
 const cta = document.querySelector('.float-cta');
-const hero = document.querySelector('.hero');
+const hero = document.querySelector('.fv');
 const contact = document.getElementById('contact');
 if (cta && 'IntersectionObserver' in window) {
   const seen = new Set();
