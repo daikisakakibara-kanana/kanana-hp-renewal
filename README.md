@@ -43,6 +43,7 @@ https://kanana-tech.jp （公開先: Cloudflare Pages。ドメインの契約は
 - `assets/img/hero-sea-*.jpg`: トップの写真
 - `assets/img/representative.jpg`: 代表写真
 - `assets/img/v2/*.jpg`: 各ページの写真（Unsplash、images.unsplash.com から取得、Unsplash License）
+- `web/assets/img/strength-*.png`: LPの強み01〜03の図（scratchpadのHTMLをPlaywrightで書き出した画像。pc＝824px幅の2倍、sp＝311px幅の3倍）
 - `assets/img/works/*.jpg`: 制作実績の画面（各デモ版サイトのトップを 1440×900 で撮影し、1200×750 に縮小。glous-sp.jpg は iPhone 13 表示で撮影し 390×844 に縮小）
 - `assets/img/ogp.jpg`: SNSで共有されたときの画像（1200×630）
 - `assets/img/work-*.jpg`: お知らせ記事のスクリーンショット

@@ -882,3 +882,9 @@ h4 { margin: 0; }
 .pf .text-link { align-self: flex-start; }
 @media (prefers-reduced-motion: reduce) { .pf__img img { transition: none; } }
 @media (max-width: 760px) { .pf-list { grid-template-columns: 1fr; } }
+
+/* 対応可能な事例 */
+.changes__lead { margin: calc(-1 * var(--sp-2)) 0 var(--sp-4); color: var(--ink-2); }
+.change__cat { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--accent); }
+.change__text { font-size: var(--fs-small); color: var(--ink-2); line-height: 1.8; }
+@media (max-width: 760px) { .change { align-items: start; } .change__icon { grid-row: span 3; } }
