@@ -426,3 +426,27 @@ body { letter-spacing: .03em; }
 .float-cta { border-radius: 2px; background: var(--ink); box-shadow: 0 10px 24px rgba(0,0,0,.25); font-weight: 500; letter-spacing: .1em; }
 .fv .fv__lead { margin-top: 24px; }
 @media (max-width: 960px) { .fv__line { display: none; } }
+
+/* 料金メニュー（通常価格とモニター価格） */
+.plans__lead { width: min(880px, 100%); margin: 32px auto 0; text-align: center; color: var(--ink-2); }
+.plans { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; width: min(880px, 100%); margin: 32px auto 0; }
+.plan { display: flex; flex-direction: column; padding: 32px 32px 28px; background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--ink); border-radius: 2px; }
+.plan__name { font-size: 20px; font-weight: 700; letter-spacing: .04em; color: var(--ink); }
+.plan__name small { font-size: 13px; font-weight: 500; color: var(--ink-2); }
+.plan__for { margin-top: 6px; font-size: 13px; color: var(--ink-3); }
+.plan__regular { margin-top: 22px; font-size: 13px; color: var(--ink-3); }
+.plan__regular s { font-family: var(--en); font-size: 15px; }
+.plan__price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 2px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+.plan__tag { align-self: center; padding: 2px 10px; border: 1px solid var(--navy); border-radius: 2px; font-size: 12px; font-weight: 500; color: var(--navy); }
+.plan__price b { font-family: var(--en); font-size: clamp(38px, 4vw, 48px); font-weight: 400; line-height: 1.1; color: var(--navy); letter-spacing: .01em; }
+.plan__u { font-weight: 500; color: var(--ink); }
+.plan__u small { font-size: 12px; }
+.plan__inc { margin-top: 18px; display: grid; gap: 8px; font-size: 14px; }
+.plan__inc li { position: relative; padding-left: 20px; }
+.plan__inc li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 9px; height: 5px; border-left: 1px solid var(--navy); border-bottom: 1px solid var(--navy); transform: rotate(-45deg); }
+.plans__more { width: min(880px, 100%); margin: 16px auto 0; font-size: 14px; color: var(--ink-2); }
+.plans__more a { color: var(--navy); }
+@media (max-width: 760px) {
+  .plans { grid-template-columns: 1fr; gap: 16px; }
+  .plan { padding: 24px 20px; }
+}
